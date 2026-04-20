@@ -1,0 +1,20 @@
+[
+  {
+    "query_id": 1,
+    "query": "What is the attention mechanism in transformers?",
+    "expected_sources": ["attention_is_all_you_need.pdf"],
+    "difficulty": "easy"
+  },
+  {
+    "query_id": 2,
+    "query": "Compare RNNs and Transformers in terms of computational efficiency",
+    "expected_sources": ["transformers.pdf", "rnn_paper.pdf"],
+    "difficulty": "medium"
+  },
+  {
+    "query_id": 3,
+    "query": "Explain the training process for large language models",
+    "expected_sources": ["bert.pdf", "gpt_papers.pdf"],
+    "difficulty": "hard"
+  }
+]

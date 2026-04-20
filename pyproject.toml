@@ -1,0 +1,100 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-research-assistant"
+version = "1.0.0"
+description = "End-to-end intelligent research assistant with LangChain, LangGraph, and RAG"
+requires-python = ">=3.10"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+
+dependencies = [
+    # LangChain & LangGraph
+    "langchain>=0.1.0",
+    "langgraph>=0.0.1",
+    "langsmith>=0.0.1",
+    
+    # LLM providers
+    "anthropic>=0.7.0",
+    "ollama>=0.0.1",
+    
+    # Embeddings & Vector Store
+    "sentence-transformers>=2.2.0",
+    "faiss-cpu>=1.7.4",
+    
+    # Retrieval
+    "rank-bm25>=0.2.2",
+    "cross-encoder>=1.3.0",
+    
+    # Document processing
+    "PyPDF2>=3.0.0",
+    "pymupdf>=1.23.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=4.9.0",
+    
+    # Vision
+    "pillow>=10.0.0",
+    "paddleocr>=2.7.0",
+    
+    # Audio
+    "openai-whisper>=20230314",
+    
+    # Backend & Frontend
+    "fastapi>=0.104.0",
+    "uvicorn>=0.24.0",
+    "streamlit>=1.28.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    
+    # Database
+    "sqlalchemy>=2.0.0",
+    "sqlite3",
+    
+    # ML & analytics
+    "scikit-learn>=1.3.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    
+    # Reporting
+    "reportlab>=4.0.0",
+    "weasyprint>=59.0",
+    
+    # Utilities
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.66.0",
+    "requests>=2.31.0",
+    "aiohttp>=3.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.9.0",
+    "ruff>=0.0.290",
+    "mypy>=1.5.0",
+    "ipython>=8.15.0",
+    "jupyter>=1.0.0",
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
